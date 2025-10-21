@@ -1,0 +1,16 @@
+{
+  "users": [
+    { "id": 1, "name": "Salman", "email": "salman@example.com" },
+    { "id": 2, "name": "Afarh", "email": "afrah@example.com" }
+  ],
+  "quotes": [
+    { "id": 1, "quote": "Be yourself; everyone else is already taken." },
+    { "id": 2, "quote": "Simplicity is the ultimate sophistication." }
+  ],
+  "passwords": [
+    { "id": 1, "name": "salman", "password": "hashed_password_1" },
+    { "id": 2, "name": "Afrah", "password": "hashed_password_2" },
+    { "id": 2, "name": "Afrah", "password": "hashed_password_2" },
+    { "id": 2, "name": "Afrah", "password": "hashed_password_2" }
+  ]
+}
